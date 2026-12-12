@@ -8,7 +8,7 @@
     "heroImage": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80",
     "address": "Mota Bazaar, Vallabh Vidyanagar, Anand, Gujarat 388120",
     "hours": "Mon–Sun, 8:00 AM – 12:00 AM",
-    "phone": "",
+    "phone": "+919328691416",
     "rating": 4.5,
     "ratingCount": 13,
     "currency": "INR"
@@ -16,13 +16,16 @@
   "links": {
     "order": {
       "label": "Order",
-      "url": ""
+      "url": "https://www.swiggy.com"
     },
-    "platforms": [],
+    "platforms": [
+      { "label": "Order on Swiggy", "url": "https://www.swiggy.com" },
+      { "label": "Order on Zomato", "url": "https://www.zomato.com" }
+    ],
     "whatsapp": "",
     "instagram": "",
     "directions": "",
-    "reviews": ""
+    "reviews": "https://scan4feedback.com/r/cafe-hom-17-vvn"
   },
   "features": [
     {

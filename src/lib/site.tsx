@@ -79,14 +79,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
             if (localRes.ok) {
               const local: unknown = await localRes.json();
               if (isSiteData(local)) {
-                merged = {
-                  ...json,
-                  cafe: {
-                    ...json.cafe,
-                    address: local.cafe.address,
-                    hours: local.cafe.hours,
-                  },
-                };
+                merged = { ...local, categories: json.categories };
               }
             }
           } catch {

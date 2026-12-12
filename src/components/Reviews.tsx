@@ -107,7 +107,7 @@ export function Reviews({
         {canLeaveReview ? (
           <div className="pt-2">
             <Button href={safeReviewsUrl} external variant="outlineDark" size="md">
-              <span>Leave a review</span>
+              <span>Review us</span>
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
             </Button>
           </div>
