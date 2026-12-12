@@ -1,0 +1,62 @@
+{
+  "cafe": {
+    "name": "Cafe HOM’17",
+    "tagline": "Good food, good company, a little more joy in the day.",
+    "intro": "Fresh fast food under ₹200 in Vallabh Vidyanagar · Open daily till midnight.",
+    "about": "A neighborhood fast-food café in Mota Bazaar, Vallabh Vidyanagar—freshly made plates around ₹1–200 per person, served hot daily from 8:00 AM to 12:00 AM.",
+    "logoUrl": "/assets/aistudio/IMG_1254_a513ff99.PNG",
+    "heroImage": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80",
+    "address": "Mota Bazaar, Vallabh Vidyanagar, Anand, Gujarat 388120",
+    "hours": "Mon–Sun, 8:00 AM – 12:00 AM",
+    "phone": "",
+    "rating": 4.5,
+    "ratingCount": 13,
+    "currency": "INR"
+  },
+  "links": {
+    "order": {
+      "label": "Order",
+      "url": ""
+    },
+    "platforms": [],
+    "whatsapp": "",
+    "instagram": "",
+    "directions": "",
+    "reviews": ""
+  },
+  "features": [
+    {
+      "icon": "flame",
+      "title": "Fresh to order",
+      "text": "Cooked hot right after you order."
+    },
+    {
+      "icon": "coffee",
+      "title": "Hot and quick",
+      "text": "Fast service for everyday breaks."
+    },
+    {
+      "icon": "heart",
+      "title": "Under ₹200",
+      "text": "Honest portions around ₹1–200 per person."
+    },
+    {
+      "icon": "smile",
+      "title": "Open till midnight",
+      "text": "Daily from 8:00 AM to 12:00 AM."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Dev Patel",
+      "text": "Everything I ordered tasted fresh, especially the burger.",
+      "when": "2 weeks ago"
+    },
+    {
+      "author": "Google reviewer",
+      "text": "The staff made us feel right at home.",
+      "when": ""
+    }
+  ],
+  "categories": []
+}
